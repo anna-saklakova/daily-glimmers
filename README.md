@@ -10,7 +10,7 @@ Free to use · Works in your browser · No streaks, no pressure
 
 </div>
 
-![Daily Glimmers: notice the good, one glimmer a day. An illustrative journal card reads: A quiet walk after a busy day.](docs/preview.svg)
+[![Daily Glimmers: notice the good, one glimmer a day. An illustrative journal card reads: A quiet walk after a busy day.](docs/preview.svg)](https://daily-glimmers.lovable.app/)
 
 A kind message. A good cup of coffee. A quiet win. Daily Glimmers helps you save these moments in a personal journal and return to them later. One sentence is enough.
 
