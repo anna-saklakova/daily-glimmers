@@ -4,7 +4,7 @@
 
 **A calm space to capture the small good moments of everyday life.**
 
-[Open the app](https://daily-glimmers.lovable.app/) · [Explore the landing page](https://daily-glimmers.lovable.app/landing)
+**[Try Daily Glimmers →](https://daily-glimmers.lovable.app/)** · [Explore the landing page](https://daily-glimmers.lovable.app/landing) · [Get started](#get-started)
 
 Free to use · Works in your browser · No streaks, no pressure
 
@@ -22,7 +22,7 @@ A kind message. A good cup of coffee. A quiet win. Daily Glimmers helps you save
 
 Organize moments into **Sport, Connection, Leisure, Work, Nutrition,** and **Living**. Edit or delete entries whenever you need. Insights shows which themes appear most often and brings back a random saved moment.
 
-## Get started 🌿
+## Get started
 
 1. [Open Daily Glimmers](https://daily-glimmers.lovable.app/) and create an account with email or Google.
 2. Choose a day, write something good that happened, select a tag, and press **Add**.
@@ -53,4 +53,4 @@ Open `http://localhost:8080` for the journal or `http://localhost:8080/landing` 
 
 ---
 
-Created by [Anna Saklakova](https://github.com/anna-saklakova).
+Created by [Anna Saklakova](https://github.com/anna-saklakova) · [Explore more projects](https://github.com/anna-saklakova#selected-projects).
