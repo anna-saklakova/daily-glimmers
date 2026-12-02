@@ -1,34 +1,28 @@
-<div align="center">
+# Daily Glimmers
 
-# Daily Glimmers ✨
+Capture a small good moment in one sentence, then return to it whenever you need.
 
-**A calm space to capture the small good moments of everyday life.**
+**[Open app →](https://daily-glimmers.lovable.app/)** · [View demo](docs/demo.md) · [Landing page](https://daily-glimmers.lovable.app/landing)
 
-**[Try Daily Glimmers →](https://daily-glimmers.lovable.app/)** · [Explore the landing page](https://daily-glimmers.lovable.app/landing) · [Get started](#get-started)
+[![Daily Glimmers: notice the good. Open the journal.](docs/preview.png)](https://daily-glimmers.lovable.app/)
 
 Free to use · Works in your browser · No streaks, no pressure
-
-</div>
-
-[![Daily Glimmers: notice the good, one glimmer a day. An illustrative journal card reads: A quiet walk after a busy day.](docs/preview.svg)](https://daily-glimmers.lovable.app/)
-
-A kind message. A good cup of coffee. A quiet win. Daily Glimmers helps you save these moments in a personal journal and return to them later. One sentence is enough.
 
 ## A little space for the good
 
 | Capture | Revisit | Reflect |
 | :--- | :--- | :--- |
-| Write a short note and choose a tag. | Browse your calendar, select a day or date range, and filter by tag. | Explore **Insights** for the last 7 days, 30 days, or all time. |
+| Write a short note and choose a tag. | Browse your calendar, choose a date range, and filter by tag. | See themes across your week or month and rediscover a saved moment. |
 
-Organize moments into **Sport, Connection, Leisure, Work, Nutrition,** and **Living**. Edit or delete entries whenever you need. Insights shows which themes appear most often and brings back a random saved moment.
+Use **Sport, Connection, Leisure, Work, Nutrition,** and **Living** to organize your moments. Edit or delete entries whenever you need.
 
 ## Get started
 
 1. [Open Daily Glimmers](https://daily-glimmers.lovable.app/) and create an account with email or Google.
 2. Choose a day, write something good that happened, select a tag, and press **Add**.
-3. Come back whenever you like. Browse past entries or open **Insights** to see your collection grow.
+3. Browse past entries or open **Insights** for the last 7 days, 30 days, or all time.
 
-Your journal is linked to your account, so you can access it across devices. Use a phone, tablet, or desktop browser. Missing a day is fine.
+Your journal follows your account across devices. Missing a day is fine.
 
 <details>
 <summary><strong>Run your own copy</strong></summary>
@@ -53,4 +47,4 @@ Open `http://localhost:8080` for the journal or `http://localhost:8080/landing` 
 
 ---
 
-Created by [Anna Saklakova](https://github.com/anna-saklakova) · [Explore more projects](https://github.com/anna-saklakova#selected-projects).
+[More projects by Anna Saklakova →](https://github.com/anna-saklakova#selected-projects)
