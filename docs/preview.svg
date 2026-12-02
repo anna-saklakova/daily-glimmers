@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title description">
+  <title id="title">Daily Glimmers</title>
+  <desc id="description">Notice the good. One glimmer a day. An illustrative journal card with a small good moment and a Leisure tag.</desc>
+  <rect width="1200" height="380" rx="24" fill="#fcfaf6"/>
+  <circle cx="1070" cy="40" r="180" fill="#fae9d8"/>
+  <circle cx="800" cy="360" r="140" fill="#f5eee4"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path d="M69 56 L74 72 L90 77 L74 82 L69 98 L64 82 L48 77 L64 72 Z" fill="#e88830"/>
+    <text x="104" y="86" font-size="24" font-weight="700" fill="#252b34">Daily Glimmers</text>
+    <text x="56" y="178" font-size="48" font-weight="700" letter-spacing="-1.6" fill="#252b34">Notice the good.</text>
+    <text x="56" y="238" font-size="48" font-weight="700" letter-spacing="-1.6" fill="#d97424">One glimmer a day.</text>
+    <text x="59" y="300" font-size="20" fill="#68707c">Small moments. A sentence to keep them.</text>
+    <rect x="666" y="77" width="470" height="240" rx="22" fill="#ecdfcd" opacity="0.55"/>
+    <rect x="660" y="69" width="470" height="240" rx="22" fill="#fff" stroke="#e9e3da"/>
+    <text x="692" y="112" font-size="16" fill="#737985">A small good moment</text>
+    <path d="M1085 92 L1089 103 L1100 107 L1089 111 L1085 122 L1081 111 L1070 107 L1081 103 Z" fill="#e88830"/>
+    <text x="692" y="174" font-size="24" fill="#252b34">A quiet walk</text>
+    <text x="692" y="210" font-size="24" fill="#252b34">after a busy day.</text>
+    <rect x="692" y="246" width="91" height="31" rx="15.5" fill="#f2eafb"/>
+    <text x="711" y="267" font-size="16" fill="#8951b7">Leisure</text>
+  </g>
+</svg>

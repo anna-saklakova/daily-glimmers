@@ -1,0 +1,229 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 98%;
+    --foreground: 220 20% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 15%;
+
+    --primary: 24 80% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 40 20% 94%;
+    --secondary-foreground: 220 20% 25%;
+
+    --muted: 40 15% 92%;
+    --muted-foreground: 220 10% 50%;
+
+    --accent: 40 25% 90%;
+    --accent-foreground: 220 20% 15%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 40 15% 88%;
+    --input: 40 15% 88%;
+    --ring: 24 80% 55%;
+
+    --radius: 0.75rem;
+
+    /* Tag colors */
+    --tag-sport: 28 90% 55%;
+    --tag-relationships: 340 70% 58%;
+    --tag-hobby: 270 55% 58%;
+    --tag-work: 215 70% 55%;
+    --tag-nutrition: 145 55% 45%;
+    --tag-housework: 220 12% 55%;
+
+    --tag-sport-bg: 28 90% 95%;
+    --tag-relationships-bg: 340 70% 95%;
+    --tag-hobby-bg: 270 55% 95%;
+    --tag-work-bg: 215 70% 95%;
+    --tag-nutrition-bg: 145 55% 94%;
+    --tag-housework-bg: 220 12% 94%;
+
+    --sidebar-background: 40 25% 96%;
+    --sidebar-foreground: 220 15% 30%;
+    --sidebar-primary: 24 80% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 40 20% 92%;
+    --sidebar-accent-foreground: 220 20% 15%;
+    --sidebar-border: 40 15% 88%;
+    --sidebar-ring: 24 80% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer utilities {
+  .card-enter {
+    animation: cardPop 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  }
+
+  @keyframes cardPop {
+    0% {
+      opacity: 0;
+      transform: translateY(12px) scale(0.96);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+
+  .fade-in {
+    animation: fadeIn 0.3s ease-out forwards;
+  }
+
+  @keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+  }
+
+  .day-has-entry {
+    position: relative;
+  }
+
+  .day-has-entry::after {
+    content: "";
+    position: absolute;
+    bottom: 2px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background-color: hsl(var(--primary));
+  }
+
+  .insight-fade-in {
+    animation: insightFade 0.6s ease-out both;
+  }
+
+  @keyframes insightFade {
+    0% {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Hero card flip animation */
+  .hero-card-hidden {
+    opacity: 0;
+    transform: rotateX(90deg);
+  }
+
+  .hero-card-flip {
+    animation: heroFlip 0.65s cubic-bezier(0.34, 1.3, 0.64, 1) forwards;
+  }
+
+  @keyframes heroFlip {
+    0% {
+      opacity: 0;
+      transform: rotateX(90deg) scale(0.95);
+    }
+    40% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 1;
+      transform: rotateX(0deg) scale(1);
+    }
+  }
+
+  /* Big hero emoji sparkle — right side */
+  .hero-sparkle-big {
+    opacity: 0;
+    font-size: 36px;
+    line-height: 1;
+    animation: bigSparkle 2.6s ease-in-out forwards;
+    filter: drop-shadow(0 0 8px hsl(40, 90%, 65%));
+  }
+
+  @keyframes bigSparkle {
+    0% {
+      opacity: 0;
+      transform: scale(0.3) rotate(-15deg);
+    }
+    12% {
+      opacity: 1;
+      transform: scale(1.15) rotate(5deg);
+    }
+    30% {
+      opacity: 0.9;
+      transform: scale(0.95) rotate(-3deg);
+    }
+    50% {
+      opacity: 0.85;
+      transform: scale(1.05) rotate(2deg);
+    }
+    75% {
+      opacity: 0.5;
+      transform: scale(0.9) rotate(-1deg);
+    }
+    100% {
+      opacity: 0;
+      transform: scale(0.4) rotate(8deg);
+    }
+  }
+
+  /* Star clusters — fade in, twinkle, fade out */
+  .hero-sparkle-cluster {
+    opacity: 0;
+    animation: clusterTwinkle 2.2s ease-in-out forwards;
+  }
+
+  @keyframes clusterTwinkle {
+    0% {
+      opacity: 0;
+      transform: scale(0.2);
+    }
+    15% {
+      opacity: 1;
+      transform: scale(1.2);
+    }
+    30% {
+      opacity: 0.75;
+      transform: scale(0.9);
+    }
+    50% {
+      opacity: 0.95;
+      transform: scale(1.08);
+    }
+    70% {
+      opacity: 0.6;
+      transform: scale(0.95);
+    }
+    85% {
+      opacity: 0.3;
+      transform: scale(0.85);
+    }
+    100% {
+      opacity: 0;
+      transform: scale(0.3);
+    }
+  }
+
+}

@@ -1,0 +1,1 @@
+ALTER TABLE public.important_activity_logs DROP COLUMN user_email;
